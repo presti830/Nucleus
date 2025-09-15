@@ -1,0 +1,72 @@
+Privacy Policy – Nucleus
+
+Effective Date: 15.9.2025
+
+Nucleus (“Bot”, “we”, “our”, or “us”) respects your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights when using our Discord bot.
+
+1. Information We Collect
+
+When you use Nucleus, we may collect the following information:
+
+Discord User ID – to identify users making requests.
+
+Server ID – to manage queues and playback for each Discord server.
+
+Song requests – the tracks you request via commands like !play.
+
+Timestamps – for logging errors or usage statistics.
+
+Note: We do not collect personal messages, passwords, or any sensitive personal information.
+
+2. How We Use Your Information
+
+We use the data collected to:
+
+Operate Nucleus and manage music playback queues.
+
+Provide user feedback in Discord (e.g., now playing messages).
+
+Log errors and monitor performance to improve the bot.
+
+3. Data Sharing
+
+Nucleus does not sell, trade, or share your data with third parties.
+
+We may interact with third-party platforms (YouTube, SoundCloud, Spotify) only to fetch metadata or stream music, but we do not store credentials or private data from these services.
+
+4. Data Retention
+
+Data is stored temporarily in memory while the bot is active in a server.
+
+Once the bot leaves a server or the queue is cleared, all related data is deleted automatically.
+
+5. Third-Party Services
+
+Nucleus streams music from third-party services.
+
+We are not responsible for the privacy policies or data practices of these services.
+
+Users must comply with the Terms of Service and Privacy Policies of YouTube, SoundCloud, Spotify, and any other integrated service.
+
+6. Security
+
+We implement basic security measures to protect the data we temporarily store.
+
+However, no system is completely secure, and users use the bot at their own risk.
+
+7. Children’s Privacy
+
+Nucleus is not intended for children under 13.
+
+We do not knowingly collect information from children under 13.
+
+8. Changes to This Policy
+
+We may update this Privacy Policy from time to time.
+
+Updates will take effect immediately upon posting. Continued use of Nucleus constitutes acceptance of any changes.
+
+9. Contact
+
+If you have questions about this Privacy Policy or how your data is used, contact us at:
+projectnucleusbusiness@gmail.com
